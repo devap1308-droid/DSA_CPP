@@ -1,0 +1,85 @@
+# ==========================================
+# C++ Compiled Binaries & Build Artifacts
+# ==========================================
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.ko
+*.elf
+*.gch
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.lib
+*.a
+*.la
+*.lo
+*.dll
+*.so
+*.so.*
+*.dylib
+
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# ==========================================
+# Visual Studio (Solutions, Projects & Cache)
+# ==========================================
+*.sln
+*.slnx
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.slnx.docstates
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cache
+*.log
+*.tlog
+*.tmp
+ipch/
+
+# VS Code (optional, in case you ever open the folder in VS Code)
+.vscode/
+
+# ==========================================
+# OS-Specific Files
+# ==========================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
